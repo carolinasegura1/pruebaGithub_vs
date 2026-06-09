@@ -8,21 +8,25 @@ create or replace PACKAGE P_INFORME_CLIENTES_FICS AS
 
   PROCEDURE PR_INSERTA_VALORACION ( P_FECHA  DATE,
 									 P_FONDO 	VARCHAR2,
-									 P_ESPECIE VARCHAR2) ;
+									 P_ESPECIE VARCHAR2,
+                   P_TX IN NUMBER DEFAULT NULL) ;
                                      
   
    
    PROCEDURE PR_INSERTA_VENTAS (P_FECHA  DATE,
 										 P_FONDO 	VARCHAR2,
-										 P_ESPECIE VARCHAR2 );
+										 P_ESPECIE VARCHAR2,
+                     P_TX IN NUMBER DEFAULT NULL );
 
   PROCEDURE PR_INSERTA_COMPRAS( P_FECHA  DATE,
 									     P_FONDO 	VARCHAR2,
-										  P_ESPECIE VARCHAR2) ;
+										  P_ESPECIE VARCHAR2,
+                      P_TX IN NUMBER DEFAULT NULL) ;
 
   PROCEDURE PR_INSERTA_OPERACIONES(P_FECHA DATE,
 								  P_FONDO VARCHAR2 DEFAULT NULL,
-								  P_ESPECIE VARCHAR2 DEFAULT NULL);                                          
+								  P_ESPECIE VARCHAR2 DEFAULT NULL,
+                  P_TX IN NUMBER DEFAULT NULL);                                          
 
   PROCEDURE P_COMPARA_MOTIRV_TMP ;
 
